@@ -9,6 +9,41 @@
   },
   "entries": [
     {
+      "id": "20261130-204647-jvu6",
+      "title": "R A D E E, Salazierthaous",
+      "commanders": [
+        "R A D E E",
+        "Salazierthaous"
+      ],
+      "guild": {
+        "id": "95708762-3C54-F011-81AC-95DFE50946EB",
+        "name": "Hazardous Guild",
+        "tag": "HZRD"
+      },
+      "dateStart": "2026-12-01T01:46:47.000Z",
+      "dateEnd": "2026-12-01T02:44:18.060Z",
+      "dateLabel": "11/30/2026, 8:46:47 PM - 11/30/2026, 9:44:18 PM",
+      "url": "https://dEVIEous.github.io/hazardous_gw2/?report=20261130-204647-jvu6",
+      "publishedBy": "dEVIEous",
+      "summary": {
+        "borderlandsPct": 0,
+        "mapSlices": [
+          {
+            "name": "World vs World",
+            "value": 17,
+            "color": "#64748b"
+          },
+          {
+            "name": "Eternal Battlegrounds",
+            "value": 1,
+            "color": "#ffffff"
+          }
+        ],
+        "avgSquadSize": 15,
+        "avgEnemySize": 67
+      }
+    },
+    {
       "id": "20261129-200922-qfl1",
       "title": "R A D E E, Salazierthaous",
       "commanders": [
