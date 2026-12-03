@@ -9,6 +9,36 @@
   },
   "entries": [
     {
+      "id": "20261202-200703-82sv",
+      "title": "Mr Sa Lads, R A D E E",
+      "commanders": [
+        "Mr Sa Lads",
+        "R A D E E"
+      ],
+      "guild": {
+        "id": "95708762-3C54-F011-81AC-95DFE50946EB",
+        "name": "Hazardous Guild",
+        "tag": "HZRD"
+      },
+      "dateStart": "2026-12-03T01:07:03.000Z",
+      "dateEnd": "2026-12-03T01:56:47.804Z",
+      "dateLabel": "12/2/2026, 8:07:03 PM - 12/2/2026, 8:56:47 PM",
+      "url": "https://dEVIEous.github.io/hazardous_gw2/?report=20261202-200703-82sv",
+      "publishedBy": "dEVIEous",
+      "summary": {
+        "borderlandsPct": 0,
+        "mapSlices": [
+          {
+            "name": "World vs World",
+            "value": 30,
+            "color": "#64748b"
+          }
+        ],
+        "avgSquadSize": 27,
+        "avgEnemySize": 44
+      }
+    },
+    {
       "id": "20261130-204647-jvu6",
       "title": "R A D E E, Salazierthaous",
       "commanders": [
