@@ -9,6 +9,36 @@
   },
   "entries": [
     {
+      "id": "20261202-211905-3ole",
+      "title": "Papa Akram, R A D E E",
+      "commanders": [
+        "Papa Akram",
+        "R A D E E"
+      ],
+      "guild": {
+        "id": "95708762-3C54-F011-81AC-95DFE50946EB",
+        "name": "Hazardous Guild",
+        "tag": "HZRD"
+      },
+      "dateStart": "2026-12-03T02:19:05.000Z",
+      "dateEnd": "2026-12-03T03:07:18.028Z",
+      "dateLabel": "12/2/2026, 9:19:05 PM - 12/2/2026, 10:07:18 PM",
+      "url": "https://dEVIEous.github.io/hazardous_gw2/?report=20261202-211905-3ole",
+      "publishedBy": "dEVIEous",
+      "summary": {
+        "borderlandsPct": 0,
+        "mapSlices": [
+          {
+            "name": "World vs World",
+            "value": 10,
+            "color": "#64748b"
+          }
+        ],
+        "avgSquadSize": 50,
+        "avgEnemySize": 56
+      }
+    },
+    {
       "id": "20261202-200703-82sv",
       "title": "Mr Sa Lads, R A D E E",
       "commanders": [
