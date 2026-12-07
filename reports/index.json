@@ -5,9 +5,43 @@
   "glassSurfaces": false,
   "generator": {
     "app": "axibridge",
-    "version": "3.25.0"
+    "version": "3.35.0"
   },
   "entries": [
+    {
+      "id": "20261206-200446-vrex",
+      "title": "R A D E E",
+      "commanders": [
+        "R A D E E"
+      ],
+      "guild": {
+        "id": "95708762-3C54-F011-81AC-95DFE50946EB",
+        "name": "Hazardous Guild",
+        "tag": "HZRD"
+      },
+      "dateStart": "2026-12-07T01:04:46.000Z",
+      "dateEnd": "2026-12-07T02:02:42.201Z",
+      "dateLabel": "12/6/2026, 8:04:46 PM - 12/6/2026, 9:02:42 PM",
+      "url": "https://dEVIEous.github.io/hazardous_gw2/?report=20261206-200446-vrex",
+      "publishedBy": "dEVIEous",
+      "summary": {
+        "borderlandsPct": 0,
+        "mapSlices": [
+          {
+            "name": "World vs World",
+            "value": 19,
+            "color": "#64748b"
+          },
+          {
+            "name": "Eternal Battlegrounds",
+            "value": 11,
+            "color": "#ffffff"
+          }
+        ],
+        "avgSquadSize": 28,
+        "avgEnemySize": 37
+      }
+    },
     {
       "id": "20261202-211905-3ole",
       "title": "Papa Akram, R A D E E",
