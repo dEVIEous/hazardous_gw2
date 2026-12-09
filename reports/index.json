@@ -1,6 +1,6 @@
 {
   "colorPalette": "violet-purple",
-  "axiTheme": "flat",
+  "axiTheme": "default",
   "glass": false,
   "glassSurfaces": false,
   "generator": {
@@ -8,6 +8,35 @@
     "version": "3.35.0"
   },
   "entries": [
+    {
+      "id": "20261207-181241-vahk",
+      "title": "Lurëä",
+      "commanders": [
+        "Lurëä"
+      ],
+      "guild": {
+        "id": "9F02DC40-A030-ED11-81AC-95DFE50946EB",
+        "name": "Wölves Of Wär",
+        "tag": "PACK"
+      },
+      "dateStart": "2026-12-08T02:12:41.000Z",
+      "dateEnd": "2026-12-08T02:59:07.145Z",
+      "dateLabel": "12/7/2026, 6:12:41 PM - 12/7/2026, 6:59:07 PM",
+      "url": "https://dEVIEous.github.io/hazardous_gw2/?report=20261207-181241-vahk",
+      "publishedBy": "dEVIEous",
+      "summary": {
+        "borderlandsPct": 0,
+        "mapSlices": [
+          {
+            "name": "World vs World",
+            "value": 25,
+            "color": "#64748b"
+          }
+        ],
+        "avgSquadSize": 31,
+        "avgEnemySize": 36
+      }
+    },
     {
       "id": "20261206-200446-vrex",
       "title": "R A D E E",
