@@ -9,6 +9,35 @@
   },
   "entries": [
     {
+      "id": "20261214-201459-24wv",
+      "title": "R A D E E",
+      "commanders": [
+        "R A D E E"
+      ],
+      "guild": {
+        "id": "95708762-3C54-F011-81AC-95DFE50946EB",
+        "name": "Hazardous Guild",
+        "tag": "HZRD"
+      },
+      "dateStart": "2026-12-15T01:14:59.000Z",
+      "dateEnd": "2026-12-15T02:45:50.126Z",
+      "dateLabel": "12/14/2026, 8:14:59 PM - 12/14/2026, 9:45:50 PM",
+      "url": "https://dEVIEous.github.io/hazardous_gw2/?report=20261214-201459-24wv",
+      "publishedBy": "dEVIEous",
+      "summary": {
+        "borderlandsPct": 1,
+        "mapSlices": [
+          {
+            "name": "Green Borderlands",
+            "value": 14,
+            "color": "#22c55e"
+          }
+        ],
+        "avgSquadSize": 14,
+        "avgEnemySize": 37
+      }
+    },
+    {
       "id": "20261213-200807-bdpi",
       "title": "Salazierthaous",
       "commanders": [
